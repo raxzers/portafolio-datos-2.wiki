@@ -3,83 +3,83 @@
 Se define como software que esta por encima del hardware.
 
 Provee:
-* API(interfaz de programación de aplicaciones) para los desarrolladores para abstaer recuersos
+* API(interfaz de programación de aplicaciones) para los des arrolladores para abstraer recursos
 * Maneja los recursos de la pc
 
-Funciones principales (gestion):
+Funciones principales (gestión):
 * procesos
 * memoria
 * entrada y salidas (I/O)
 * discos
 ## Gestión de la memoria
-El RAM es un recurso valiosos conforme mejora la tecnologia aumenta la capacidad y abarata costo, pero los programas cada vez se hace  grandes.
-Existen diferentes esquemas de gestion para la multiprogramción y estos se creacaron desde los inicios de las computadoras digitales:
-* ### Sin abstraccion
-  * el ram se utiliza como un bloque 
-  * para llegar a la multiprogramcion se realizan los intercambios de  los programas
-  * para evitar que la instrucciones de los programas realizaran cambios en otros programas se realza un conteo de todas las instrucciones y se le suma a los saltos **reubicacion estatica**.
+El RAM es un recurso valiosos conforme mejora la tecnología aumenta la capacidad y abarata costo, pero los programas cada vez se hace  grandes.
+Existen diferentes esquemas de gestión para la multi-programción y estos se crearon desde los inicios de las computadoras digitales:
+* ### Sin abstracción
+  * RAM se utiliza como un bloque 
+  * Para llegar a la multi-programación se realizan los intercambios de  los programas
+  * Para evitar que la instrucciones de los programas realizaran cambios en otros programas se realza un conteo de todas las instrucciones y se le suma a los saltos **reubicación estática**.
 * ### Espacio de direcciones 
   * Cada programa es asignado a un bloque.
-  * aparte de las instrucciones se agregan dos registros adicionales **Base** y **limite**.
+  * Aparte de las instrucciones se agregan dos registros adicionales **Base** y **limite**.
   * **Base** es donde empieza el programa. 
-  * **limite** la longitud de el programa.
-  * se utiliza el intercambio para la multiprogramacion donde caraga **TODO** programa en el ram.
-* ### Memoria vitual
+  * **Limite** la longitud de el programa.
+  * Se utiliza el intercambio para la multi-programación donde cagara **TODO** programa en el RAM.
+* ### Memoria virtual
   * Cada programa es separado por paginas que son un conjunto de instrucciones. 
-  * todas la pagias son de un tamaño fijo.
-  * la memomria vitual es una abstraccion  del RAM **No existe en Fisico**.
+  * Todas la paginas son de un tamaño fijo.
+  * La memoria virtual es una abstracción  del RAM **No existe en Físico**.
   
-## Gestión de la memoria (codificacion)
+## Gestión de la memoria (codificación)
 Un proceso es un programa en ejecución. ademas tiene una estructura bien definida
 ### Memory layout
 ![alt text](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/memoryLayoutC.jpg)
 #### Stack
-* utiliza el esquema **LIFO**
+* Utiliza el esquema **LIFO**
 * Compuesto por stack frames
-  * estos frames son formados por los metodos en el tiempo de ejecución
-  * cuando el metodo termina  el frame se libera y sigue el que esta debajo
-  * estos frames guardan:
-      * Variables automaticas
-      * la linea de retorno para  cuando  termina la ejecución
-      * argumentos llamados
-  * es auto gestionado y trasparante
+  * Estos frames son formados por los métodos en el tiempo de ejecución
+  * Cuando el método termina  el frame se libera y sigue el que esta debajo
+  * Estos frames guardan:
+      * Variables automáticas
+      * Linea de retorno para  cuando  termina la ejecución
+      * Argumentos llamados
+  * Es auto gestionado y trasparente
 #### Heap
 * Gestionado por el programador
-* tiene una interacion directa con la memoria
-* interaccion:
+* Tiene una interacción directa con la memoria
+* Interacción:
   * Reservar
   * liberar
-  * redimensionar
-* en terminos de **C**:
+  * Re-dimensionar
+* En términos de **C**:
   * Malloc
   * Calloc
   * Realloc
   * Free
  
-**¿se puede evitar el usar el heap?**
+**¿Se puede evitar el usar el heap?**
 
-**Sí**,depende del lenguaje de programacion pero se pierde:
+**Sí**,depende del lenguaje de programación pero se pierde:
 
  Estructuras  de datos interesantes
  
-**__Con una gran poder conlleva una gran resposabilidad__**
+**__Con una gran poder conlleva una gran responsabilidad__**
 
 **Memory Leak** cuando no se libera lo que se utiliza
 
-Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmentado, el proceso de desfragmentado tiene su costo.
+Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmentado, el proceso de des-fragmentado tiene su costo.
 
-##### cuando se usa
-* depende de la logica del programa
-* bloques muy largos
-* variables que necesitan estar mucho tiempo
-* estructuras que crecen de forma dinamica
+**Cuando se usa** 
+* Depende de la lógica del programa
+* Bloques muy largos
+* Variables que necesitan estar mucho tiempo
+* Estructuras que crecen de forma dinámica
 
 
-|  | heap | stack |
+|  | Heap | Stack |
 | --------- | --------- | --------- |
-|+ | tiempo de vida |conveniete |
-|  |gestion de memoria |eficiente|
-|  ||copia locales|
-|-| más trabajo, | poco tiempo de vida|
-|  |mas errores|comucacion restringida|
+|+ | Tiempo de vida |Conveniente |
+|  |Gestión de memoria |Eficiente|
+|  ||Copia locales|
+|-| Más trabajo, | Poco tiempo de vida|
+|  |Más errores|Comunicación restringida|
 

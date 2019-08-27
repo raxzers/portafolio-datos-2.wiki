@@ -83,3 +83,4 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 |-| Más trabajo, | Poco tiempo de vida|
 |  |Más errores|Comunicación restringida|
 
+## Punteros

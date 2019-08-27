@@ -84,3 +84,18 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 |  |Más errores|Comunicación restringida|
 
 ## Punteros
+* Manipulan la memoria
+* Almacena direcciones donde se guarda información
+* Tipo de datos especial
+* * int*
+* * double*
+* * struct*
+* * void *
+* Tamaño de un int
+* Especificar el tipo
+* * Revisar errores
+* * Cuantos bytes se van a usar
+* Maneja el heap
+* **&**: asigna el valor de puntero
+* *: el valor que a punta el puntero 
+* Valor default **bad value** 

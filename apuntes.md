@@ -85,17 +85,40 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 
 ## Punteros
 * Manipulan la memoria
-* Almacena direcciones donde se guarda información
-* Tipo de datos especial
-* * int*
-* * double*
-* * struct*
-* * void *
+* Almacena direcciones donde se guarda informaciónç
 * Tamaño de un int
 * Especificar el tipo
-* * Revisar errores
-* * Cuantos bytes se van a usar
+  * Revisar errores
+  * Cuantos bytes se van a usar
 * Maneja el heap
 * **&**: asigna el valor de puntero
 * *: el valor que a punta el puntero 
-* Valor default **bad value** 
+* Valor default **bad value** _dirrecion random_ 
+* Desreferenciar un puntero nulo causa **Runtime error**
+ ###  Tipo de datos especial
+ * int*
+ * double*
+ * struct*
+ * void *
+### Compartir (share)
+* **Definición :** más de un puntero apuntando a una misma direccion
+* tipos:
+   * Shallow copy
+   * Deep copy
+### Arreglos 
+* Bloque **continuo** de memoria
+* Cuando se des-referencia empieza en el primer espacio del arreglo
+### Referencias 
+* Casi son punteros
+* C y C++ son punteros y en otros lenguajes  son referencias
+* depende del contexto es diferente el paso de parámetros
+* C++ aguanta referencia, implícitamente, hace & o * 
+### Paso de parámetro
+* **valor** copia de la variable __Deep copy__
+* **referencia** modifica el original (pasa en puntero ) __Shallow copy__
+> En Java los punteros son implícito:
+> * Hay menos errores, pero es más lento  
+> * El recolector de basura  pasa cierto tiempo y tiene dos fases
+>   * El marcado de  zona que no son llamadas
+>   * Reclamo de dichas zonas en  memoria
+## Analisis  de algoritmos

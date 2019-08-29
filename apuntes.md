@@ -32,7 +32,7 @@ Existen diferentes esquemas de gestión para la multi-programción y estos se cr
 ## Gestión de la memoria (codificación)
 Un proceso es un programa en ejecución. ademas tiene una estructura bien definida
 ### Memory layout
-![alt text](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/memoryLayoutC.jpg)
+![Memory layout](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/memoryLayoutC.jpg)
 #### Stack
 * Utiliza el esquema **LIFO**
 * Compuesto por stack frames
@@ -105,6 +105,8 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 * tipos:
    * Shallow copy
    * Deep copy
+
+![shallow y deep](https://jshowers.com/wp-content/uploads/2017/02/deep_vs_shallow_copy.png)
 ### Arreglos 
 * Bloque **continuo** de memoria
 * Cuando se des-referencia empieza en el primer espacio del arreglo

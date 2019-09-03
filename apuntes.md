@@ -124,3 +124,44 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 >   * El marcado de  zona que no son llamadas
 >   * Reclamo de dichas zonas en  memoria
 ## Analisis  de algoritmos
+Conjunto de instrucciones finitas y precisas efectiva.
+Carateristicas
+* Finita
+* Precisa
+* I/O
+* Efectiva
+* Deterministico
+
+
+**Efectivo VS Eficiente**
+![](http://ayshaakter.com/wp-content/uploads/2017/05/effectiveness-vs-efficiency-quote-peter-drucker.jpg)
+
+* Efectivo: que lo haga
+* Eficiente: que lo haga de la mejor manera
+
+¿Como se puede repersentar?
+* Pseudocodigo
+* Lenguaje natural (ambiguo)
+* Formal (muy tecnico)
+* Diagrama de flujo
+
+Razon para analizar algoritmos
+* consumo de recursos
+* Evaluar si se puede aplicar en otro contexto
+* comparar otros similares
+* Clasificar problemas
+* Predecir rendimiento
+* Mejorarlo y enteder como funciona
+
+factores que afecta
+* OS
+* Compilador
+* lenguaje de programacion
+* Dearrollador
+* Tamaño de la entrada
+* Aplicaciones que esta corriendo en el mismo tiempo
+
+Comparacion
+* Tiempo 
+* Espacio
+* cualquier otra

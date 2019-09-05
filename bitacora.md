@@ -21,3 +21,27 @@ Se realizó:
 * Quiz #1
 * se respondio la tarea del dia 6/08
 * continuamos con la materia de puenteros
+## 20 de agosto
+* continuamos con la materia de de punteros
+* tarea **¿que siginifica ->?**
+
+## 22 de agosto
+* realizamos Quiz #2
+* comenzamos con la materia de Analisis de algoritmos
+
+## 27 de agosto
+* Revisamos el proyecto #1
+* Repaso de la clase pasada 
+* tarea**¿como manejar las colisiones en hash?**, diferencia entre i=i+1 i++
+* clase de reposicion
+* Finalizamos de Analisis de algoritmos
+* comenzamos algoritmos de búsqueda
+
+## 29 de agosto
+* comtinuamos  algoritmos de búsqueda
+* respondemos tarea de 27 de agosto
+
+## 3 de setiembre
+* actividad: solucion de a*
+* terminado algoritmos de búsqueda
+## 5 de setiembre

@@ -175,3 +175,29 @@ Complejidad
 * espacio
 Complejidad temporal
 * tiempo que necesita
+* tamaño de input 
+* es tipo de complejidad se enfoca en operciones primitivas
+* analiza como crece la funcion mediante la estimacion de instucciones elementales
+velocidad de CPU
+* Medida en hertz
+* instrucciones por
+  * ciclo
+  * segundo
+  * contar instrucciones elemetales
+Instrucciones elementales
+* __T__ variables que depende en tiempo para ser ejecutadas
+* __T__  depende del hardware y la arquitectura
+
+
+Tipos
+* aritmetica basica
+* bitwise operadores (corrimientos)
+* operadores logicos
+* saltos (return)
+* acceso a estructuras indexadas
+* asignacion
+* declaracion
+
+For
+* n(t+1) en la comparacion (salvo sea el caso que haya un break)
+* n(t+x) donde x sea todas la instruccciones dentro del ciclo

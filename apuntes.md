@@ -180,6 +180,7 @@ Complejidad temporal
 * tamaño de input 
 * es tipo de complejidad se enfoca en operciones primitivas
 * analiza como crece la funcion mediante la estimacion de instucciones elementales
+
 velocidad de CPU
 * Medida en hertz
 * instrucciones por

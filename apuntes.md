@@ -170,9 +170,11 @@ Modelos de comparacion
 * Empirico: benchmark
 * Simulacional: caso de prueba
 * Analitico: modelos matematicos 
+
 Complejidad
 * tiempo
 * espacio
+
 Complejidad temporal
 * tiempo que necesita
 * tamaño de input 
@@ -184,6 +186,7 @@ velocidad de CPU
   * ciclo
   * segundo
   * contar instrucciones elemetales
+
 Instrucciones elementales
 * __T__ variables que depende en tiempo para ser ejecutadas
 * __T__  depende del hardware y la arquitectura

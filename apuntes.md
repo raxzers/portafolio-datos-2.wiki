@@ -164,4 +164,14 @@ factores que afecta
 Comparacion
 * Tiempo 
 * Espacio
-* cualquier otra
+* cualquier otra parte de la pc
+
+Modelos de comparacion
+* Empirico: benchmark
+* Simulacional: caso de prueba
+* Analitico: modelos matematicos 
+Complejidad
+* tiempo
+* espacio
+Complejidad temporal
+* tiempo que necesita

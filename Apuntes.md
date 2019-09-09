@@ -236,7 +236,26 @@ Notación Asintotica
 
 ## Algoritmos de Búsqueda
 * Secuencial O(N)
-* Binnario O(log(N))
+* Binario O(log(N))
 * Interpolación O(N)
+* Hash 
 
-  * ![formula](https://www.codewhoop.com/assets/img/interpolation-search-1.51fe6298.png)
+### Interpolación
+   ![formula](https://www.codewhoop.com/assets/img/interpolation-search-1.51fe6298.png)
+
+### Hash (Llave -> funcion -> Indice )
+
+Conjunto grande -> Hash -> Conjunto pequeño
+
+**Slot** conjunto de llaves
+
+ Funcion + basica __funcion identidad__ (No Usada)
+
+tipos 
+* Restas Sucesivas
+* Aritmetica modular # primo = # Baldes
+* Mid square  2ⁿ -1 
+* Truncacion
+* Folding 
+
+**Problema #1 con las colisiones**

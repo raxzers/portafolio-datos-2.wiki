@@ -145,7 +145,7 @@ Carateristicas
 * Formal (muy tecnico)
 * Diagrama de flujo
 
-Razon para analizar algoritmos
+Razón para analizar algoritmos
 * consumo de recursos
 * Evaluar si se puede aplicar en otro contexto
 * comparar otros similares
@@ -153,7 +153,7 @@ Razon para analizar algoritmos
 * Predecir rendimiento
 * Mejorarlo y enteder como funciona
 
-factores que afecta
+Factores que afecta
 * OS
 * Compilador
 * lenguaje de programacion
@@ -205,3 +205,38 @@ Tipos
 For
 * n(t+1) en la comparacion (salvo sea el caso que haya un break)
 * n(t+x) donde x sea todas la instruccciones dentro del ciclo
+
+**Importante**
+Se analiza que hace lo que más importa en otras palabra lo que hace que crezca
+El conteo es lento
+
+Escenarios
+* Peor
+* Mejor
+* Promedio
+
+En un algoritmo existen: 
+
+Problemas comunes (normales en codigo usual):
+* Constante
+* Logarítmico
+* Lineal
+* Lineal logarítmico
+* Cuadrático
+* Cubica
+
+Problemas raros (batir barro):
+* Exponencial
+* Factorial
+
+Notación Asintotica
+* se analiza en el limite
+* comportamiento del algoritmo con grandes inputs
+* Big(O)
+
+## Algoritmos de Búsqueda
+* Secuencial O(N)
+* Binnario O(log(N))
+* Interpolación O(N)
+
+  * ![formula](https://www.codewhoop.com/assets/img/interpolation-search-1.51fe6298.png)

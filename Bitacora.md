@@ -44,4 +44,6 @@ Se realizó:
 ## 3 de setiembre
 * actividad: solucion de a*
 * terminado algoritmos de búsqueda
+
 ## 5 de setiembre
+* realizamos quiz #3

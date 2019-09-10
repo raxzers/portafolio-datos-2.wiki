@@ -258,4 +258,46 @@ tipos
 * Truncacion
 * Folding 
 
-**Problema #1 con las colisiones**
+**Problema #1 con el hash**
+
+**_Colisiones (2 o + llaves en un mismo indice)_**
+
+* No se pueden evitar
+* Buscar otra funcion que aminore las colisiones 
+
+Como manejar las colisiones 
+
+Pathfinding
+
+![pathfinding](https://happycoding.io/tutorials/libgdx/images/pathfinding-12.png)
+
+Normalmente, se usa para resolver laberintos; esta basado en el algoritmo de dijkstra donde busca lla ruta mas corta entre 2 puntos donde se corre en una matriz y cada celda es un nodo.
+
+[link pathfinding js]: https://qiao.github.io/PathFinding.js/visual/
+
+Tipos
+* + simple: sin obstaculos
+
+![sin obstaculos](https://i.stack.imgur.com/9pe82.png) 
+
+* Random Bouncing (bateo entre obstaculos)
+* Objects tracing (bordea la pared)
+  * Breadth-First:desde una celda visita las celdas I iteracion 1 celda, II iteracion 2 celdas ...
+  * Distance-First diferente entre vertical y Horizontal con diagonales, la diagonales + costo
+* heuristico: no necesariamente con la misma entrada obtine la misma salida Ejm: A*
+
+#### A* a estrella
+
+![a estrella](https://cdncontribute.geeksforgeeks.org/wp-content/uploads/a_-search-algorithm-5.png)
+
+Este  es un algoritmo preciso, rapido, es comunmente usado en juego para los mapas.
+
+**como funciona?**
+
+* **Punto inicial** entra al open list
+* revisa las celdas adyacentes y lo agrega
+* cuando agrego los adyacentes el padre lo meto al open list
+* costo F = G + H
+* **G**
+* **H**
+

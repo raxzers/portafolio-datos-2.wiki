@@ -298,6 +298,17 @@ Este  es un algoritmo preciso, rapido, es comunmente usado en juego para los map
 * revisa las celdas adyacentes y lo agrega
 * cuando agrego los adyacentes el padre lo meto al open list
 * costo F = G + H
-* **G**
-* **H**
+* **G**: punto inicial a cualquier otro punto de la matiz (horizontal, vertical = 10) (diagonales 14)
+* **H**: costo total de una posicion al final
 
+**como calcular H**
+
+_euclides_
+* dx = posicion final x - actual x
+* dy = posicion final y - actual y
+* H = √(dx²+dy²)
+
+_manhattan_
+* dx =  final x - actual x
+* dy =  final y - actual y
+* H = dx²+dy²

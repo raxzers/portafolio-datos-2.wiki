@@ -312,3 +312,35 @@ _manhattan_
 * dx =  final x - actual x
 * dy =  final y - actual y
 * H = dx²+dy²
+
+## UML
+
+Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
+
+**Metodologias**
+
+* Desarrrollo
+* gestion de proyecto
+* Estandares y Frameworks
+
+### Conceptos
+
+1. **Objeto**: Empaqueta datos _(atributos)_ y procedimientos_(metodos)_. La interaccion de objetos via mensajes.
+1. **Encapsulacion**: ocultar el acceso de variables
+1. **Firma de un metodo**: Nombre , parametros de entrada y la salida 
+1. conjunto de firmas = objeto
+1. **Clase**: especificacion de atributos e interfaz para el objeto
+1. **Instanciacion**: creacion de un objeto
+1. **Herencia**: Transmicion y estencion de una clase padre a una clase hija donde casi todo se pasa excepto private o protected
+1. **Abstracta (prototipo)**:interfaz comun para un sub lase que le da a una clase concreta
+1. **Override**: Metodo heredado del padre y modificado en la hija
+1. **Overload**:  Metodos con nombres iguales pero con parametros diferentes
+1. **Polimorfismo**: es tratar objetos diferentes como iguales utilizando el override  con herencia
+1. **Acoplamiento**: interaccion entre clases dentro de un modulo
+1. **Cohesion**:  intreaccion entre modulos 
+
+### UML
+
+Unified Modeling languge
+software development live clycle
+

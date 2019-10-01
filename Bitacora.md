@@ -47,3 +47,24 @@ Se realizó:
 
 ## 5 de setiembre
 * realizamos quiz #3
+
+## 10 de setiembre
+* Realizamos la actividad 1 
+
+## 12 de setiembre
+* realizamos quiz #4
+* empezamos patrones y terminamos UML
+
+## 17 de setiembre
+* continuamos hasta terminar patrones
+
+## 19 de setiembre
+* empezamos tecnicas de algoritmos
+
+## 24 de setiembre
+* realizamos Quiz#5
+* continuamos tecnicas de algoritmos
+
+## 26 de setiembre
+* continuamos tecnicas de algoritmos
+* **tarea** problema de la mochila resuelto mediante algoritmos geneticos y programacion dinamica

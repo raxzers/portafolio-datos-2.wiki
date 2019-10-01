@@ -341,6 +341,45 @@ Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
 
 ### UML
 
-Unified Modeling languge
-software development live clycle
+![uml logo](https://es.wikipedia.org/wiki/Lenguaje_unificado_de_modelado#/media/Archivo:UML_logo.svg)
+
+* Unified Modeling languge
+* software development live clycle
+* Es la notacion formal para ingienieros en computacion
+* durante 1989 a 1994 existian 50 formas de modelado
+* los 3 mas sobre salientes : Rumbaugh, Jacobson y Booch
+* 1996 uml v.1
+
+#### Porque es necesario modelar
+* comunicar
+* visualar y comparar
+* entender
+* manejar el riesgo
+
+ #### Porque es necesario
+Tecnica de ingenieria bein aceptado y es utilizado en otras disiplinas el modelado es una simplificacion.
+
+#### 3  modelos
+1. Funcional: _diagrama de casos de usos_
+1. objetos: _diagrma de clases, componentes y despliegue_
+1. dinamico: _diagrama de secuencia_
+
+**diagrama de casos de usos**
+
+intercambio de mensajaes ente usuarios puede tener un include, un caso de uso que se activa otro caso de uso, extend podria activarse y tiene herencia.
+
+**diagrama de clases**
+
+vista  estatica donde no presenta en el tiempo de ejecucion, captura la estructura de objetos e incluye todo con lo que se esta trabajando tiene * muchos 0..1
+
+**diagrama de componentes**
+
+modulos que integra el sistema
+
+**diagrama de secuencia**
+
+secuencia para satisfacer esa necesidad.
+
+## patrones de diseño
+
 

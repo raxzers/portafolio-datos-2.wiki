@@ -341,7 +341,7 @@ Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
 
 ### UML
 
-![uml logo](https://es.wikipedia.org/wiki/Lenguaje_unificado_de_modelado#/media/Archivo:UML_logo.svg)
+![uml logo](https://diagramasuml.com/wp-content/uploads/2018/12/umlogo-300x171.png)
 
 * Unified Modeling languge
 * software development live clycle

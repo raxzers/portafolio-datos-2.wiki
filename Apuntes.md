@@ -382,4 +382,35 @@ secuencia para satisfacer esa necesidad.
 
 ## patrones de diseño
 
+Regularidad discernible para resolver un problema, donde se considera una solucion general reutilizable para un problema comun en un contexto comun. todo los patrones  de dise;o tienen un costo a beneficio los primeros patrones oficiales 1994 por Gamma, Helm, Johnson, Vlissides
+
+### contenido
+* Nombre
+* Solucion
+* problema que resuelve 
+* cuando aplica
+* consecuencia
+
+### Clasificacion
+* proposito: lo que hace (creacional, estructural, comportamiento)
+* Alcance: para clases u objetos
+
+### Patrones Creacionales 
+* abstrae el proceso de instanciacion, encapsulandio el conocimeinto de como crea u oculta la instancia
+* Ej: builder
+
+### Patrones Estructurales
+* Composion entre objetos y clases
+* EJ Facade (interfaz para unir substitemas), adapter
+
+
+### Patrones comportamiento
+* observer este patron notifica cuando hay un cambio en el objeto que observa donde puede ocpar mas informacion acerca del objeto, ademas muchos depende de 1 , este como consecuencia deacopla el sujeto de observador tambiane es dificil para los observadores sobre el cambio. UN ejemplo para este parron es la comunicacion masiva.
+
+* cadena de resposabilidad encarga de responder un requerimiento del cliente a un grupo de especialistas. este  patron reduce el acoplamiento porque varios objetos úeden procesar la solicitud , es flexible porque asignar la responsabilidad, pero ouede existri la posibilidad que el paquete no sea entregado.
+
+### Como seleccionarlo?
+* preguntarse ¿si el patron resuleve el porblema? y ¿ que tanto cambio resuleve?
+
+## Calidad en software 
 

@@ -543,13 +543,21 @@ Para poder presentar un algoritmo genético Normalmente se utiliza un array de b
 El fitness representa la calidad para una solución donde hay mayor fitness mayor probabilidad de sobrevivencia
 
 Población inicial
+
 \/
+
 Selección
+
 \/
+
 Cruce
+
 \/
+
 Mutación e inversión
+
 \/
+
 Introducción en la población
 
 La reproducción tomar un par de individuos y cruza para tener uno o varios individuos nuevos la mutación es de probabilidad baja donde hay agregamos un bit nuevo en una posición aleatoria y descartamos el overflow y la inversión es mucho más bajo donde agarra una cadena y la vuelta su valor

@@ -414,3 +414,150 @@ Regularidad discernible para resolver un problema, donde se considera una soluci
 
 ## Calidad en software 
 
+Se enfocará en la calidad en el proceso y en el producto
+
+
+**QA** aseguramiento de calidad
+
+ El desarrollo y mantenimiento al proceso que sea adecuado para alcanzar la meta ejemplo es la auditoría
+
+
+**QC** control de calidad 
+
+Evalúa el producto realiza pruebas en el sistema para encontrar fallas en el producto por ejemplo son las pruebas unitarias
+
+**QA+QC= calidad del software**
+
+**ISO**: grado en las compártelo el requerimiento
+
+Existen dos tipos de requerimientos el funcional que es parte de las funciones del sistema y él no funcionan Qué son los atributos para la calidad
+
+ISO/IEC9126-1
+* Modelos de calidad
+*  Métricas internas y externas 
+* calidad en el uso de métricas
+
+
+_Métricas internas_
+* Estructura del Software 
+* Arquitectura código 
+* Atributos estáticos
+
+_Métricas externas_
+
+Como es el tema de comportarse en ciertas circunstancias
+* Funcionalidad 
+* Confiabilidad 
+* Usabilidad 
+* Eficiencia 
+* Mantenibilidad 
+* Portabilidad
+
+En un sistema nuevo este es fácil de controlar y mantener todo está limpio fácil de entender pero con el tiempo todo empieza ensuciarse de forma tal que ya cada vez cuesta más mantener este sistema. Es importante la mantenibilidad para que el sistema no se ensucie haciendo pruebas aunque cueste más tiempo para mantener saludable el sistema identificando errores y potenciales errores a futuro.
+Un ejemplo es el test driven design donde esté primero se codifican las pruebas y estas pruebas son de dos tipos
+
+Pruebas de caja negra
+
+Al realizar las pruebas de forma general donde los casos de prueba es acorde a la especificación y se calculan todos los posibles input para encontrar la mayor cantidad de errores
+
+
+Pruebas caja blanca 
+
+Está revisa la estructura interna del programa prueba casi todo el código al menos una vez
+
+Existen diferentes categorías de prueba
+
+Unit testing tenemos el White box prueba de módulos código que revisa otras partes que funcionan
+Un buen unit testing es automatizado irrepetible fácil de implementar y que puede usarse para el futuro y cualquiera puede utilizarlo
+
+Olores en el software
+* La rigidez en el software hace que sea difícil de cambiar partes
+* La fragilidad hace que por un cambio aparezcan muchos errores
+* La inmovilidad hace que cambiar los módulos o modificarlos sea difícil
+* Viscosidad depende de los parches que se le pongan al sistema y no se arreglen bien
+* Complejidad innecesaria
+* Repetición innecesaria 
+* Opacidad código difícil de leer
+
+Cómo evitar que el código apeste Con principios y prácticas de la programación
+
+## técnica de diseño de algoritmos
+
+El Diseño es un plano bosquejo para antes de construir algo:
+
+Técnicas 
+* Divide y vencerás
+* Backtracking
+* Programación dinámica
+* Algoritmos voraces
+* Algoritmos genéticos
+* Algoritmos probabilísticos
+
+
+### Algoritmos genéticos(50s y 60s)
+
+John Henry Holland
+Inspirada la teoría de evolución de Charles Darwin
+
+Algoritmo de búsqueda heurísticos mismos valores resultados diferentes
+
+Una búsqueda Random inteligente
+
+Utiliza la aleatoriedad y con un poco de el historial de individuos anteriores
+
+Simula el proceso de selección natural utilizando las técnicas de herencia mutación selección recombinación genética cada individuo representa una posible solución Y a partir de las características del individuo Crea una función de fitness
+
+Definiciones para Esta técnica
+
+* Célula es del Stream de ADN conjunto de características
+* Cromosoma set genetico
+* Genotipo colección de genes
+* Reproducción mezclar dos individuos
+* Fitness pues qué tanto puede reproducirse antes de morir
+* Sobrevivencia del más apto
+
+_Cómo funciona_
+
+Empieza con una población Random a esta población se le calcula el fitness los mejores son los que se reproducen los que tienen más bajos son descartados y los individuos del resultado de la reproducción son ingresados a la población para una nueva iteración
+
+_Cómo termina_
+
+Cuando llega un número máximo de generaciones
+⁶No hay cambia la población
+Hasta llegar hasta un cierto límite en las características del individuo
+
+Existe la posibilidad de que no se encuentre la solución
+
+
+* Individuo posible solución
+* Población conjunto de individuos
+* Espacio de búsqueda posibles soluciones
+* Cromosoma huella del individuo
+* Genoma colección de cromosomas
+* Rasgo aspecto de un individuo
+
+_Cómo se representa_
+
+Para poder presentar un algoritmo genético Normalmente se utiliza un array de bits de tamaño fijo para maximizar alta compresión y encriptación
+
+El fitness representa la calidad para una solución donde hay mayor fitness mayor probabilidad de sobrevivencia
+
+Población inicial
+\/
+Selección
+\/
+Cruce
+\/
+Mutación e inversión
+\/
+Introducción en la población
+
+La reproducción tomar un par de individuos y cruza para tener uno o varios individuos nuevos la mutación es de probabilidad baja donde hay agregamos un bit nuevo en una posición aleatoria y descartamos el overflow y la inversión es mucho más bajo donde agarra una cadena y la vuelta su valor
+
+
+
+### Divide y vencerás
+Esta técnica a agarrar el problema y lo dio su problemas a partir de estos problemas los resuelve para combinar todas las soluciones y tener la solución general
+
+El el su problema debe ser lo suficientemente pequeño para resolverse de forma recursiva
+Ser eficiente puede aplicarse un paralelo y los ejemplos son la búsqueda binaria y el merge sort

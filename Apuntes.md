@@ -587,3 +587,21 @@ _Tipos_
 * Numéricos 90% de precisión mayor tiempo mejores mejor solución
 
 
+## Web tecnologies
+
+Web page una página web puede ser estática o dinámica
+
+Web application Software que se corre en el browser
+
+Capas
+
+* Gui
+* Negocios
+* Información
+
+Para correr una aplicación web se necesita el browser una un Server de base de datos y un server en aplicación
+
+AJAX asynchronuos javascript and XML
+
+Angular  JS cliente
+Node  JS Server

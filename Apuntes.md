@@ -605,3 +605,38 @@ AJAX asynchronuos javascript and XML
 
 Angular  JS cliente
 Node  JS Server
+
+## Almacenamiento
+
+El almacenamiento es volátil y el secundario es persistente
+
+Hdd a ssd
+
+Es no volátil tiene platos rígidos con superficies magnéticas estos platos están Unidos sin pila y tienen por ambas caras una cabeza de lectoescritura electromagnética estos discos tienen acceso directo al mismo tiempo para cruzar información y cualquier parte del disco
+
+Además estos discos están hechos de aluminio y vidrio recubiertos con un óxido férrico o cobalto
+
+Pistas
+Se definen Cómo anillos concéntricos que almacenan los bytes la pista cero es la pista más exterior al círculo cada disco por cada cara tienen la pista cero
+
+_Sectores_
+* Es la unidad básica del plato son 512 bits de almacenamiento
+* Disco>platos>pistas>sectores>cluster
+* Sector Gap sector  gap
+* Sirve para la detección de errores y corregirlos
+* También ayudan para saber donde comienzan los sectores
+
+_Cabezas de lectura y escritura_
+* Es una interfaz entre los pulsos electromagnéticos y las superficies del disco
+
+* Los cilindros son todas las pistas x de un disco donde x es cualquier número
+
+
+_IDE_
+ATA después parallel ATA
+
+Actualmente se usa Serial ATA
+
+_SCSI_ **Small Computer System Interface**
+Estandar para conectarse a un dispositivo
+

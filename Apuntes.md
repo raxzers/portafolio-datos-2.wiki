@@ -817,3 +817,73 @@ Ordena los archivos en una lista enlazada en el disco El problema es que no hay 
 
 Son los nodos indexados enlista los atributos y direcciones del archivo y ocupa memoria cuando están abiertos
 
+### Algoritmos de compresión
+
+**deficion básica** Codificar con menos bits que el original
+
+Dos tipos
+
+**Sin perdida** reduce los restantes pero tiene toda la información
+
+**Con pérdida** reduce los redundante pero es una aproximación al original
+
+**_Porque es bueno comprimir reduce el espacio_**
+
+**Con perdida**
+
+El archivo comprimido tiene pérdida las aproximaciones no son exactas del archivo original **más utilizado multimedia y en streaming **
+
+**Sin perdida**
+
+El archivo comprimido puede ser reconstruido al original
+
+Ejemplos
+
+**Huffman **
+
+_Creado por david huffman en 1950 en el MIT _
+
+Asigna códigos binarios a los caracteres a su debida frecuencia
+
+El conteo de caracteres se enlista de forma de nada y los dos más bajos Crean un árbol con la suma de los dos caracteres hasta completar toda la árbol y tener un árbol binario
+Donde la 0 va a la izquierda y 1 va a la derecha
+
+**LZ77**
+ 
+_Abraham Lemper  y Jacob Ziv_
+
+El algoritmo de compresión LZ77, también conocido como LZ1, es un algoritmo sin pérdida, el cual se utiliza cuando la información a comprimir es crítica y no se puede perder información, por ejemplo en los archivos ejecutables o tablas de bases de datos. Actualmente, se sigue utilizando como base de los nuevos algoritmos.
+
+Es fácil de usar y muy eficiente.
+
+LZ77 es conocido como la “columna vertebral” de algoritmos de compresión modernos tales como:
+
+DEFLATE: Usado por formatos PNG, ZIP Y GZIP.
+LZMA: Usado por 7zip y xz.
+LZSS: Usado por WinRAR con el algoritmo de Huffman.
+
+_¿como funciona?_
+
+
+Compuesta por dos partes para comprimir :
+* Buffer de anticipación
+* Buffer de búsqueda
+
+Resultado es un diccionario de caracteres
+[offset, longitud, carácter siguiente]
+
+
+
+**LZ78**
+
+Similar a lz77
+Diccionario = {indice,caracter}
+
+**LZW**
+ lz78 mejorado
+Diccionario ={indice,caracter}
+gif
+al comprimir se  se tiene tres espacio pasado presente futuro
+futuro = pasado + presente
+
+

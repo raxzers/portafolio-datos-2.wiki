@@ -839,7 +839,7 @@ El archivo comprimido puede ser reconstruido al original
 
 Ejemplos
 
-**Huffman **
+**Huffman**
 
 _Creado por david huffman en 1950 en el MIT _
 
@@ -859,7 +859,9 @@ Es fácil de usar y muy eficiente.
 LZ77 es conocido como la “columna vertebral” de algoritmos de compresión modernos tales como:
 
 DEFLATE: Usado por formatos PNG, ZIP Y GZIP.
+
 LZMA: Usado por 7zip y xz.
+
 LZSS: Usado por WinRAR con el algoritmo de Huffman.
 
 _¿como funciona?_
@@ -881,9 +883,13 @@ Diccionario = {indice,caracter}
 
 **LZW**
  lz78 mejorado
+
 Diccionario ={indice,caracter}
+
 gif
+
 al comprimir se  se tiene tres espacio pasado presente futuro
+
 futuro = pasado + presente
 
 

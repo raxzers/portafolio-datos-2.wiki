@@ -632,11 +632,30 @@ _Cabezas de lectura y escritura_
 * Los cilindros son todas las pistas x de un disco donde x es cualquier número
 
 
-_IDE_
+_IDE_ ** Integrated Drive Electronics**
 ATA después parallel ATA
 
 Actualmente se usa Serial ATA
 
 _SCSI_ **Small Computer System Interface**
 Estandar para conectarse a un dispositivo
+
+
+## Arreglo de discos
+
+**Data Striping**
+
+División lógica de los bloques de un archivo
+
+**Mirroring**
+
+Réplica de discos en espacios diferentes
+
+**Bit de paridad**
+
+Un bit en que se agrega al final para chequeo de errores ver si es par o impar
+
+**paridad par**, se cuentan **el número de unos. Si el total es impar**, el bit de paridad se _establece en uno__ y por tanto la suma del total anterior con este bit de paridad, daría par. Si el conteo de bits uno es par, entonces el bit de paridad(par) se deja en 0, pues ya es par. 
+
+**paridad impar**, la situación es la contraria. Se suman los bits cuyo valor es uno, si da un número impar de bits, entonces el bit de paridad(impar) es cero. Y si la suma de los bits cuyo valor es uno es par, entonces el bit de paridad(impar) se establece en uno, haciendo impar la cuenta total de bits uno. 
 

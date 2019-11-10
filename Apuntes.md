@@ -718,3 +718,102 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 * Mínimo de 4 discos 
 * Excelente en redundancia y rendimiento 
 * Tiene un costo sociado pero bueno para aplicaciones críticas
+
+
+### File System
+El filesystem se encarga de saber dónde están los espacios disponibles para poder almacenar la información.
+
+Los archivos son una abstracción de la información. También son una unidad lógica información creada por un proceso son independientes uno de otro. Tambien la persistencia en un archivo significa que dicho archivo no puede ser modificado por otro proceso
+
+_Ej_
+1. FAT32
+1. ExFAT
+1. NTFS
+1. Ext2
+1. Ext3
+1. CDFS
+
+
+Los programadores usan un API para interactuar con el filesystem
+
+Características
+* Persistencia
+* Velocidad 
+* Capacidad macenamiento 
+* Sharing
+* Protection fácil de usar 
+* Acceso aleatorio
+
+_Glosario_
+
+* **Disco** almacenamiento permanente
+* **Bloques** sector la unidad más pequeña del disco o del file System
+* **Partición** un subconjunto de bloques
+* **Volumen** colección de bloques
+* **Superbloque** lugar donde el filesystem guarda información crítica
+
+_Archivos_
+Abstracción para guardar la información en el disco ocultando los detalles de la implementación
+
+Forma de estructurar un archivo
+* Byte de secuencia
+* Récord de tamaño fijo 
+* Árbol de récords
+
+Byte de secuencia
+
+* El sistema operativo no le importa lo que hay
+* Sólo de bytes 
+* Antiguamente utilizado en unix y Windows 
+* Flexible pero el sistema operativo no ayuda
+
+Récord de tamaño fijo
+* La estructura son bloques utilizados normalmente m y tiene un tamaño fijo
+
+Árbol de secuencia
+* Normalmente se usan arboles b
+* Los récords tienen diferente tamaño
+* Cada récord tiene tamaño en específico 
+* Usan todas las llaves
+
+Tipos de archivo
+
+* Regulares todos los archivos doc pdef exetera
+* Directorios zona sistema de archivo donde mantienen la estructura
+* Caracteres especiales para entrada y salida de impresoras terminales en redes
+* Archivos binarios son los ejecutables
+
+_Formas para acceder los archivos_
+
+**Secuencial** en los primeros sistemas operativos va en orden y un ejemplo son las cintas magnéticas
+
+**Acceso aleatorio** Busca en cualquier parte de los discos se utiliza actualmente
+
+_La metadata es la información de la información_
+
+Ejemplo
+* Protección
+* Creador
+* Dueño
+* Que sea sólo para lectura
+* Si está oculto
+
+Directorio son los archivos que estructuran de forma más fácil la estructura jerárquica
+
+En el layout sector cero es el master Boot récord que después viene la tabla de particiones
+![disk layout](http://www.pixelbeat.org/docs/disk/grub.png)
+
+_Como se guada la informacion_
+
+**Alocación continua** está todo pegado
+
+Problema de la alocación continua de la fragmentación del disco
+
+**Lista enlazada de alocación**
+ 
+Ordena los archivos en una lista enlazada en el disco El problema es que no hay acceso aleatorio
+
+**Inodos**
+
+Son los nodos indexados enlista los atributos y direcciones del archivo y ocupa memoria cuando están abiertos
+

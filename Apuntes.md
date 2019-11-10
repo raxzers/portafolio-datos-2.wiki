@@ -552,5 +552,38 @@ La reproducción tomar un par de individuos y cruza para tener uno o varios indi
 ### Divide y vencerás
 Esta técnica a agarrar el problema y lo dio su problemas a partir de estos problemas los resuelve para combinar todas las soluciones y tener la solución general
 
-El el su problema debe ser lo suficientemente pequeño para resolverse de forma recursiva
+El  subproblema debe ser lo suficientemente pequeño para resolverse de forma recursiva
 Ser eficiente puede aplicarse un paralelo y los ejemplos son la búsqueda binaria y el merge sort
+
+
+### Backtracking
+
+El backtrack es una metodología donde prueban todas las posibles soluciones Y puede que encuentre todas las soluciones el recursivo y éste se representa como un árbol de Estados donde los nodos son la solución y si no la encuentras te devuelven anterior poner los ejemplos son como resolver el problema de las 8 reinas y el lenguaje de programacion prolog
+
+### Programación dinámica
+
+
+Establecido por **Richard E Bellman**
+Esta técnica descompone el problema en su problemas casi igual a divide vencerás tiene una subestructura óptima y la diferencia entre Esta técnica es que los existe una memoria la cual puede traslapar los problemas que se repitan mi ejemplo es fibonacci y memorización de resultados
+
+### Algoritmos voraces
+
+Toma la mejor decisión sobre la marcha las elecciones locales podrían encontrar la solución óptima gasta precisión por rendimiento encuentra una respuesta muy cercana a la óptima un ejemplo es el problema del cajero y el algoritmo de dijkstra
+
+Partes del algoritmos voraces
+* Conjunto camdidato
+* Función seleccion
+* Evaluación de los candidatos son parte de la solucion
+* Función global
+* Función optima
+
+### Probabilisticos
+
+Estos algoritmos toma la decisión con un factor de aleatoriedad para encontrar la óptima solución cuesta mucho con un mismo input tiene resultado diferente, estos pueden fallar o nunca terminar de ejecutarse, podemos obtener posibles diferentes soluciones. Un fallo de Hardware hace que la solución no sea la correcta.
+
+_Tipos_
+* Las Vegas si hay solución avisa que encontró una
+* Montecarlo entre mayor tiempo mayor en mayor posibilidad encuentra la respuesta
+* Numéricos 90% de precisión mayor tiempo mejores mejor solución
+
+

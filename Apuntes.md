@@ -841,7 +841,7 @@ Ejemplos
 
 **Huffman**
 
-_Creado por david huffman en 1950 en el MIT _
+_Creado por David Huffman en 1950 en el MIT_
 
 Asigna códigos binarios a los caracteres a su debida frecuencia
 

@@ -659,3 +659,62 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 
 **paridad impar**, la situación es la contraria. Se suman los bits cuyo valor es uno, si da un número impar de bits, entonces el bit de paridad(impar) es cero. Y si la suma de los bits cuyo valor es uno es par, entonces el bit de paridad(impar) se establece en uno, haciendo impar la cuenta total de bits uno. 
 
+## RAID **redundant array of independent disks**
+
+0
+* Stripping de bloques 
+* No tiene paridad
+* No tiene Mirroring 
+* No tiene redundancia 
+* Mejorar rendimiento 
+* Tiene espacio extra a un mínimo de 2 discos
+
+1
+* Mirroring
+* Es que la grabación de datos es más lenta
+* Muy común del RAID 1 es su uso en servidores de archivos.
+
+
+2
+* Striping en bits 
+* Rotación sincrónica
+* Disco de paridad para cada disco
+
+3
+* Striping en bytes
+* Bit de paridad 
+* Transferencia de datos video imágenes
+
+4
+* Striping en bloque
+* Disco esclusiva paridad 
+* Control errores
+* Acceso independiente 
+* Mínimo de 3 discos 
+* Volumen Dinámico 
+* Cuello de botella 
+* Operan de forma independiente 
+* Tienen una entrada y salida paralela
+
+
+5 
+* Paridad repartido entre los discos
+* Técnica de recuperación de información mediante del XOR
+* Striping en bloque
+* Tolerancia a fallos 
+* Buen rendimiento 
+* Buena redundancia 
+* Lectura rápida escritura lenta 
+* Espacio disponible = ((discos-1)*tamaño del disco mas pequeño)
+* XOR se aplica en los stripes
+
+6 
+* Striping en bloque 
+* Doble distribucion paridad
+* Tolerancia 
+
+1-0
+* Mirroring y stripping
+* Mínimo de 4 discos 
+* Excelente en redundancia y rendimiento 
+* Tiene un costo sociado pero bueno para aplicaciones críticas

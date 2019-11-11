@@ -662,6 +662,8 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 ## RAID **redundant array of independent disks**
 
 0
+
+![raid 0](https://es.wikipedia.org/wiki/RAID#/media/Archivo:Raid0.png)
 * Stripping de bloques 
 * No tiene paridad
 * No tiene Mirroring 
@@ -670,6 +672,7 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 * Tiene espacio extra a un mínimo de 2 discos
 
 1
+![raid 1](https://es.wikipedia.org/wiki/RAID#/media/Archivo:Raid1.png)
 * Mirroring
 * Es que la grabación de datos es más lenta
 * Muy común del RAID 1 es su uso en servidores de archivos.

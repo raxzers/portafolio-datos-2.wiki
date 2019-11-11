@@ -7,10 +7,10 @@ Provee:
 * Maneja los recursos de la pc
 
 Funciones principales (gestión):
-* procesos
-* memoria
-* entrada y salidas (I/O)
-* discos
+* Procesos
+* Memoria
+* Entrada y Salidas (I/O)
+* Discos
 ## Gestión de la memoria
 El RAM es un recurso valiosos conforme mejora la tecnología aumenta la capacidad y abarata costo, pero los programas cada vez se hace  grandes.
 Existen diferentes esquemas de gestión para la multi-programción y estos se crearon desde los inicios de las computadoras digitales:

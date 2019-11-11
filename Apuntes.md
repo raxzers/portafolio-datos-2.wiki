@@ -663,7 +663,8 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 
 0
 
-![raid 0](https://es.wikipedia.org/wiki/RAID#/media/Archivo:Raid0.png)
+![raid 0](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-0-300x243.png)
+
 * Stripping de bloques 
 * No tiene paridad
 * No tiene Mirroring 
@@ -672,23 +673,29 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 * Tiene espacio extra a un mínimo de 2 discos
 
 1
-![raid 1](https://es.wikipedia.org/wiki/RAID#/media/Archivo:Raid1.png)
+
+![raid 1](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-1-300x260.png)
+
 * Mirroring
 * Es que la grabación de datos es más lenta
 * Muy común del RAID 1 es su uso en servidores de archivos.
 
 
 2
+![raid 2](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-2-300x163.png)
 * Striping en bits 
 * Rotación sincrónica
 * Disco de paridad para cada disco
 
 3
+![raid 3](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-3-300x162.png)
 * Striping en bytes
 * Bit de paridad 
 * Transferencia de datos video imágenes
 
 4
+![raid 4](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-4-300x167.png)
+
 * Striping en bloque
 * Disco esclusiva paridad 
 * Control errores
@@ -701,6 +708,7 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 
 
 5 
+![raid 5](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-5-300x165.png)
 * Paridad repartido entre los discos
 * Técnica de recuperación de información mediante del XOR
 * Striping en bloque
@@ -712,11 +720,13 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 * XOR se aplica en los stripes
 
 6 
+![raid 6](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-6-300x131.png)
 * Striping en bloque 
 * Doble distribucion paridad
 * Tolerancia 
 
 1-0
+![raid 1-0](https://www.profesionalreview.com/wp-content/uploads/2019/01/RAID-01.png)
 * Mirroring y stripping
 * Mínimo de 4 discos 
 * Excelente en redundancia y rendimiento 

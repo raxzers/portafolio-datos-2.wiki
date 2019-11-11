@@ -92,7 +92,7 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
   * Cuantos bytes se van a usar
 * Maneja el heap
 * **&**: asigna el valor de puntero
-* *: el valor que a punta el puntero 
+* *: El valor que a punta el puntero 
 * Valor default **bad value** _dirrecion random_ 
 * Desreferenciar un puntero nulo causa **Runtime error**
  ###  Tipo de datos especial
@@ -113,11 +113,11 @@ Cuando se tiene espacios libres, pero no continuos se le dice que esta fragmenta
 ### Referencias 
 * Casi son punteros
 * C y C++ son punteros y en otros lenguajes  son referencias
-* depende del contexto es diferente el paso de parámetros
+* Depende del contexto es diferente el paso de parámetros
 * C++ aguanta referencia, implícitamente, hace & o * 
 ### Paso de parámetro
-* **valor** copia de la variable __Deep copy__
-* **referencia** modifica el original (pasa en puntero ) __Shallow copy__
+* **Valor** copia de la variable __Deep copy__
+* **Referencia** modifica el original (pasa en puntero ) __Shallow copy__
 > En Java los punteros son implícito:
 > * Hay menos errores, pero es más lento  
 > * El recolector de basura  pasa cierto tiempo y tiene dos fases
@@ -146,9 +146,9 @@ Carateristicas
 * Diagrama de flujo
 
 Razón para analizar algoritmos
-* consumo de recursos
+* Consumo de recursos
 * Evaluar si se puede aplicar en otro contexto
-* comparar otros similares
+* Comparar otros similares
 * Clasificar problemas
 * Predecir rendimiento
 * Mejorarlo y enteder como funciona
@@ -172,21 +172,21 @@ Modelos de comparacion
 * Analitico: modelos matematicos 
 
 Complejidad
-* tiempo
-* espacio
+* Tiempo
+* Espacio
 
 Complejidad temporal
-* tiempo que necesita
-* tamaño de input 
-* es tipo de complejidad se enfoca en operciones primitivas
-* analiza como crece la funcion mediante la estimacion de instucciones elementales
+* Tiempo que necesita
+* Tamaño de input 
+* Es tipo de complejidad se enfoca en operciones primitivas
+* Analiza como crece la funcion mediante la estimacion de instucciones elementales
 
-velocidad de CPU
+Velocidad de CPU
 * Medida en hertz
-* instrucciones por
-  * ciclo
-  * segundo
-  * contar instrucciones elemetales
+* Instrucciones por
+  * Ciclo
+  * Segundo
+  * Contar instrucciones elemetales
 
 Instrucciones elementales
 * __T__ variables que depende en tiempo para ser ejecutadas
@@ -194,13 +194,13 @@ Instrucciones elementales
 
 
 Tipos
-* aritmetica basica
-* bitwise operadores (corrimientos)
-* operadores logicos
-* saltos (return)
-* acceso a estructuras indexadas
-* asignacion
-* declaracion
+* Aritmetica basica
+* Bitwise operadores (corrimientos)
+* Operadores logicos
+* Saltos (return)
+* Acceso a estructuras indexadas
+* Asignacion
+* Declaracion
 
 For
 * n(t+1) en la comparacion (salvo sea el caso que haya un break)
@@ -230,8 +230,8 @@ Problemas raros (batir barro):
 * Factorial
 
 Notación Asintotica
-* se analiza en el limite
-* comportamiento del algoritmo con grandes inputs
+* Se analiza en el limite
+* Comportamiento del algoritmo con grandes inputs
 * Big(O)
 
 ## Algoritmos de Búsqueda
@@ -251,7 +251,7 @@ Conjunto grande -> Hash -> Conjunto pequeño
 
  Funcion + basica __funcion identidad__ (No Usada)
 
-tipos 
+Tipos 
 * Restas Sucesivas
 * Aritmetica modular # primo = # Baldes
 * Mid square  2ⁿ -1 
@@ -267,7 +267,7 @@ tipos
 
 Como manejar las colisiones 
 
-Pathfinding
+### Pathfinding
 
 ![pathfinding](https://happycoding.io/tutorials/libgdx/images/pathfinding-12.png)
 
@@ -276,7 +276,7 @@ Normalmente, se usa para resolver laberintos; esta basado en el algoritmo de dij
 [link pathfinding js]: https://qiao.github.io/PathFinding.js/visual/
 
 Tipos
-* + simple: sin obstaculos
+* + Simple: sin obstaculos
 
 ![sin obstaculos](https://i.stack.imgur.com/9pe82.png) 
 
@@ -284,7 +284,7 @@ Tipos
 * Objects tracing (bordea la pared)
   * Breadth-First:desde una celda visita las celdas I iteracion 1 celda, II iteracion 2 celdas ...
   * Distance-First diferente entre vertical y Horizontal con diagonales, la diagonales + costo
-* heuristico: no necesariamente con la misma entrada obtine la misma salida Ejm: A*
+* Heuristico: no necesariamente con la misma entrada obtine la misma salida Ejm: A*
 
 #### A* a estrella
 
@@ -292,12 +292,12 @@ Tipos
 
 Este  es un algoritmo preciso, rapido, es comunmente usado en juego para los mapas.
 
-**como funciona?**
+**¿Como funciona?**
 
 * **Punto inicial** entra al open list
-* revisa las celdas adyacentes y lo agrega
-* cuando agrego los adyacentes el padre lo meto al open list
-* costo F = G + H
+* Revisa las celdas adyacentes y lo agrega
+* Cuando agrego los adyacentes el padre lo meto al open list
+* Costo F = G + H
 * **G**: punto inicial a cualquier otro punto de la matiz (horizontal, vertical = 10) (diagonales 14)
 * **H**: costo total de una posicion al final
 
@@ -320,7 +320,7 @@ Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
 **Metodologias**
 
 * Desarrrollo
-* gestion de proyecto
+* Gestion de proyecto
 * Estandares y Frameworks
 
 ### Conceptos
@@ -328,7 +328,7 @@ Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
 1. **Objeto**: Empaqueta datos _(atributos)_ y procedimientos_(metodos)_. La interaccion de objetos via mensajes.
 1. **Encapsulacion**: ocultar el acceso de variables
 1. **Firma de un metodo**: Nombre , parametros de entrada y la salida 
-1. conjunto de firmas = objeto
+1. Conjunto de firmas = objeto
 1. **Clase**: especificacion de atributos e interfaz para el objeto
 1. **Instanciacion**: creacion de un objeto
 1. **Herencia**: Transmicion y estencion de una clase padre a una clase hija donde casi todo se pasa excepto private o protected
@@ -344,52 +344,52 @@ Debe de existir un blance entre la planificacion y la ejecucion de un proyecto.
 ![uml logo](https://diagramasuml.com/wp-content/uploads/2018/12/umlogo-300x171.png)
 
 * Unified Modeling languge
-* software development live clycle
+* **S**oftware **D**evelopment **L**ive **C**lycle
 * Es la notacion formal para ingienieros en computacion
-* durante 1989 a 1994 existian 50 formas de modelado
-* los 3 mas sobre salientes : Rumbaugh, Jacobson y Booch
+* Durante 1989 a 1994 existian 50 formas de modelado
+* Los 3 mas sobre salientes : Rumbaugh, Jacobson y Booch
 * 1996 uml v.1
 
 #### Porque es necesario modelar
-* comunicar
-* visualar y comparar
-* entender
-* manejar el riesgo
+* Comunicar
+* Visualar y Comparar
+* Entender
+* Manejar el riesgo
 
  #### Porque es necesario
 Tecnica de ingenieria bein aceptado y es utilizado en otras disiplinas el modelado es una simplificacion.
 
 #### 3  modelos
 1. Funcional: _diagrama de casos de usos_
-1. objetos: _diagrma de clases, componentes y despliegue_
-1. dinamico: _diagrama de secuencia_
+1. Objetos: _diagrma de clases, componentes y despliegue_
+1. Dinamico: _diagrama de secuencia_
 
-**diagrama de casos de usos**
+**Diagrama de casos de usos**
 
 intercambio de mensajaes ente usuarios puede tener un include, un caso de uso que se activa otro caso de uso, extend podria activarse y tiene herencia.
 
-**diagrama de clases**
+**Diagrama de clases**
 
 vista  estatica donde no presenta en el tiempo de ejecucion, captura la estructura de objetos e incluye todo con lo que se esta trabajando tiene * muchos 0..1
 
-**diagrama de componentes**
+**Diagrama de componentes**
 
 modulos que integra el sistema
 
-**diagrama de secuencia**
+**Diagrama de secuencia**
 
 secuencia para satisfacer esa necesidad.
 
-## patrones de diseño
+## Patrones de diseño
 
 Regularidad discernible para resolver un problema, donde se considera una solucion general reutilizable para un problema comun en un contexto comun. todo los patrones  de dise;o tienen un costo a beneficio los primeros patrones oficiales 1994 por Gamma, Helm, Johnson, Vlissides
 
 ### contenido
 * Nombre
 * Solucion
-* problema que resuelve 
-* cuando aplica
-* consecuencia
+* Problema que resuelve 
+* Cuando aplica
+* Consecuencia
 
 ### Clasificacion
 * proposito: lo que hace (creacional, estructural, comportamiento)
@@ -397,25 +397,24 @@ Regularidad discernible para resolver un problema, donde se considera una soluci
 
 ### Patrones Creacionales 
 * abstrae el proceso de instanciacion, encapsulandio el conocimeinto de como crea u oculta la instancia
-* Ej: builder
+* Ej: Builder
 
 ### Patrones Estructurales
 * Composion entre objetos y clases
-* EJ Facade (interfaz para unir substitemas), adapter
+* Ej: Facade (interfaz para unir substitemas), Adapter
 
 
 ### Patrones comportamiento
-* observer este patron notifica cuando hay un cambio en el objeto que observa donde puede ocpar mas informacion acerca del objeto, ademas muchos depende de 1 , este como consecuencia deacopla el sujeto de observador tambiane es dificil para los observadores sobre el cambio. UN ejemplo para este parron es la comunicacion masiva.
+* **Observer** este patron notifica cuando hay un cambio en el objeto que observa donde puede ocpar mas informacion acerca del objeto, ademas muchos depende de 1 , este como consecuencia deacopla el sujeto de observador tambiane es dificil para los observadores sobre el cambio. UN ejemplo para este parron es la comunicacion masiva.
 
-* cadena de resposabilidad encarga de responder un requerimiento del cliente a un grupo de especialistas. este  patron reduce el acoplamiento porque varios objetos úeden procesar la solicitud , es flexible porque asignar la responsabilidad, pero ouede existri la posibilidad que el paquete no sea entregado.
+* **Cadena de resposabilidad** encarga de responder un requerimiento del cliente a un grupo de especialistas. este  patron reduce el acoplamiento porque varios objetos úeden procesar la solicitud , es flexible porque asignar la responsabilidad, pero ouede existri la posibilidad que el paquete no sea entregado.
 
 ### Como seleccionarlo?
-* preguntarse ¿si el patron resuleve el porblema? y ¿ que tanto cambio resuleve?
+* Preguntarse ¿si el patron resuleve el porblema? y ¿ que tanto cambio resuleve?
 
 ## Calidad en software 
 
 Se enfocará en la calidad en el proceso y en el producto
-
 
 **QA** aseguramiento de calidad
 
@@ -435,7 +434,7 @@ Existen dos tipos de requerimientos el funcional que es parte de las funciones d
 ISO/IEC9126-1
 * Modelos de calidad
 *  Métricas internas y externas 
-* calidad en el uso de métricas
+* Calidad en el uso de métricas
 
 
 _Métricas internas_
@@ -456,12 +455,12 @@ Como es el tema de comportarse en ciertas circunstancias
 En un sistema nuevo este es fácil de controlar y mantener todo está limpio fácil de entender pero con el tiempo todo empieza ensuciarse de forma tal que ya cada vez cuesta más mantener este sistema. Es importante la mantenibilidad para que el sistema no se ensucie haciendo pruebas aunque cueste más tiempo para mantener saludable el sistema identificando errores y potenciales errores a futuro.
 Un ejemplo es el test driven design donde esté primero se codifican las pruebas y estas pruebas son de dos tipos
 
-Pruebas de caja negra
+**Pruebas de caja negra**
 
 Al realizar las pruebas de forma general donde los casos de prueba es acorde a la especificación y se calculan todos los posibles input para encontrar la mayor cantidad de errores
 
 
-Pruebas caja blanca 
+**Pruebas caja blanca** 
 
 Está revisa la estructura interna del programa prueba casi todo el código al menos una vez
 
@@ -470,7 +469,8 @@ Existen diferentes categorías de prueba
 Unit testing tenemos el White box prueba de módulos código que revisa otras partes que funcionan
 Un buen unit testing es automatizado irrepetible fácil de implementar y que puede usarse para el futuro y cualquiera puede utilizarlo
 
-Olores en el software
+**Olores en el software**
+
 * La rigidez en el software hace que sea difícil de cambiar partes
 * La fragilidad hace que por un cambio aparezcan muchos errores
 * La inmovilidad hace que cambiar los módulos o modificarlos sea difícil
@@ -481,7 +481,7 @@ Olores en el software
 
 Cómo evitar que el código apeste Con principios y prácticas de la programación
 
-## técnica de diseño de algoritmos
+## Técnica de diseño de algoritmos
 
 El Diseño es un plano bosquejo para antes de construir algo:
 
@@ -495,6 +495,8 @@ Técnicas
 
 
 ### Algoritmos genéticos(50s y 60s)
+
+![genticos](http://wordpress.danieltubau.com/wp-admin/images/2011/09/evolucion.jpg)
 
 John Henry Holland
 Inspirada la teoría de evolución de Charles Darwin
@@ -607,6 +609,8 @@ Angular  JS cliente
 Node  JS Server
 
 ## Almacenamiento
+
+![alamcenamiento](https://www.administracionderedes.com/wp-content/uploads/2017/12/dispositivos-de-almacenamiento-de-datos-725.jpg)
 
 El almacenamiento es volátil y el secundario es persistente
 
@@ -734,6 +738,10 @@ Un bit en que se agrega al final para chequeo de errores ver si es par o impar
 
 
 ### File System
+
+![file system](https://cdn3.iconfinder.com/data/icons/miscellaneous-1-black/64/reopen_folder_file_open_operating_system-512.png)
+
+
 El filesystem se encarga de saber dónde están los espacios disponibles para poder almacenar la información.
 
 Los archivos son una abstracción de la información. También son una unidad lógica información creada por un proceso son independientes uno de otro. Tambien la persistencia en un archivo significa que dicho archivo no puede ser modificado por otro proceso
@@ -832,7 +840,9 @@ Son los nodos indexados enlista los atributos y direcciones del archivo y ocupa 
 
 ### Algoritmos de compresión
 
-**deficion básica** Codificar con menos bits que el original
+![compresion](https://www.incubaweb.com/wp-content/uploads/2016/09/compresion-zip-de-archivos.jpg)
+
+**Deficion básica** Codificar con menos bits que el original
 
 Dos tipos
 

@@ -905,4 +905,29 @@ al comprimir se  se tiene tres espacio pasado presente futuro
 
 futuro = pasado + presente
 
+## SQL
+SQL es un lenguaje de computación que se asemeja al inglés, pero que comprenden los programas de base de datos. Todas las consultas que ejecuta usan SQL en segundo plano.
 
+* INSERT: ​  añadir nuevos datos.
+* UPDATE:  actualizar o cambiar datos existentes.
+* DELETE: ​  eliminar datos existentes.
+* SELECT: ​  leer datos. 
+
+
+para crear una tabla
+
+```
+CREATE TABLE Nota(
+
+    idCurso varchar(50) NOT NULL,
+
+    carnet varchar(10) NOT NULL,
+
+    nota int NOT NULL,
+
+    FOREIGN KEY (idCurso) REFERENCES Curso(idCurso),
+
+    FOREIGN KEY (carnet) REFERENCES Estudiante(carnet)
+
+    );
+```

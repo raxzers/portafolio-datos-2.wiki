@@ -906,6 +906,8 @@ al comprimir se  se tiene tres espacio pasado presente futuro
 futuro = pasado + presente
 
 ## SQL
+![sql logo](http://blog.desafiolatam.com/wp-content/uploads/2018/05/sql-logo.png)
+
 SQL es un lenguaje de computación que se asemeja al inglés, pero que comprenden los programas de base de datos. Todas las consultas que ejecuta usan SQL en segundo plano.
 
 * INSERT: ​  añadir nuevos datos.

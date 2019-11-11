@@ -931,3 +931,77 @@ CREATE TABLE Nota(
 
     );
 ```
+Insertar en una tabla
+```
+INSERT INTO //nombre de la tabla
+(campo 1, campo2, campo 3,...)
+VALUES
+(valor1,valor2,valor3,...);
+```
+
+Eliminar valor en tabla
+```
+DELETE FROM //nombre de la tabla
+WHERE //nombre de la columna = //valor de la columna;
+
+```
+
+Actualizar valores en tabla
+```
+UPDATE  //nombre de la tabla
+SET //nombre de la columna = //valor de la columna
+WHERE //nombre de la columna a cambiar = //valor de la columna  a cambiar;
+
+```
+
+Seleccionar los valores en la tabla
+```
+SELECT //valor a traer 
+FROM //nombre de la tabla 
+WHERE //nombre de la columna = //valor de la columna;
+
+```
+
+
+Seleccionar los valores en la tabla con alias
+```
+SELECT* (todo en la tabla)
+FROM Estudiante E (alias a la tabla) 
+WHERE E.carrera = ‘ce’;
+
+```
+
+
+Seleccionar los valores en la tabla con alias , valores intermedios
+```
+SELECT* (todo en la tabla)
+FROM Estudiante E (alias a la tabla) 
+WHERE E.edad = BETWEEN 18 AND 22;
+```
+
+Seleccionar los valores en la tabla con alias , valores que contanga los valores en posiciones diferentes
+```
+SELECT* (todo en la tabla)
+FROM Estudiante E (alias a la tabla) 
+WHERE E.nombre LIKE ‘%A%’ (que contenga el valor ); ‘A%’ (que inicie el valor ), ‘%A’ (que termine el valor )
+
+```
+
+Seleccionar los valores en tablas con alias , y se unen con un valor específico
+```
+SELECT* (todo en la tabla)
+FROM Estudiante E  INNER JOIN Nota N(alias  las tablas) 
+ON E.carnet=N.carnet (donde el valor de tabla 1 = tabla 2)
+WHERE E.carnet =(‘201465’,’201503’);
+
+```
+
+
+Seleccionar los valores específico en tablas con alias , y se unen con un valor específico
+```
+SELECT E.carnet, N.idcurso, N.nota (valores específicos de las tablas)
+FROM Estudiante E  INNER JOIN Nota N(alias  las tablas) 
+ON E.carnet = N.carnet (donde el valor de tabla 1 = tabla 2)
+WHERE E.carnet =(‘201465’,’201503’);
+
+```

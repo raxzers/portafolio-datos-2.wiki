@@ -68,3 +68,43 @@ Se realizó:
 ## 26 de setiembre
 * continuamos tecnicas de algoritmos
 * **tarea** problema de la mochila resuelto mediante algoritmos geneticos y programacion dinamica
+
+## 1 de octubre
+* actividad para entretener 
+* comenzamos estructuras de almacenamiento
+
+## 3 de octubre
+* Quiz #6 
+* comenzamos arreglo de discos
+
+## 8 de octubre
+* Actidad de informacion de raid 1 y exposicion
+* continuamos con arreglo de discos
+
+## 15 de octubre
+* actividad de encuentra la 5 o 7 diferencias
+* continuamos con arreglo de discos 
+* empezamos con file system
+
+## 17 de octubre
+* comenzamos de compresion hasta huffman
+
+## 24 de octubre
+* Quiz #7
+* Actividad: exposición de los algoritmos de compresion (LZ77, LZ78,LZW)
+
+## 31 de octubre
+* quiz #8 y #9
+* comenzamos el taller de SQL
+
+## 5 de noviembre
+* Actividad portafolio #2
+* fin del taller de SQL
+
+
+## 7 de noviembre
+* quiz #10
+* Ultima actividad: mi bitacora de experiencias
+
+
+
